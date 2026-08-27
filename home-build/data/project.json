@@ -1,0 +1,89 @@
+{
+  "name": "Our Home",
+  "codeName": "Sitebook",
+  "productName": "Owner's Desk",
+  "tagline": "You two are the general contractor. Cursor is the project office.",
+  "owners": [
+    {
+      "id": "you",
+      "name": "You",
+      "role": "Owner-builder / GC",
+      "focus": "Contracts, money, schedule, inspections"
+    },
+    {
+      "id": "partner",
+      "name": "Partner",
+      "role": "Owner-builder / GC",
+      "focus": "Design, selections, vendor communication"
+    }
+  ],
+  "startedOn": "2026-08-27",
+  "targetMoveIn": "",
+  "currentPhaseId": "preconstruction",
+  "land": {
+    "status": "owned",
+    "address": "TBD — add the street or legal description in Hammonton, NJ",
+    "parcel": "",
+    "acres": null,
+    "jurisdiction": "Town of Hammonton, Atlantic County, New Jersey (Pinelands Town)",
+    "zoning": "TBD — confirm district on the town zoning map before design",
+    "utilities": {
+      "power": "unknown",
+      "water": "unknown",
+      "sewer": "unknown",
+      "gas": "unknown",
+      "internet": "unknown"
+    },
+    "notes": "Land is in Hammonton. Zoning permit is required before any UCC construction permit. Confirm district, Pinelands management area, wetlands within 300 feet, and sewer vs septic before hiring an architect for full CDs."
+  },
+  "financing": {
+    "type": "TBD",
+    "lender": "",
+    "notes": "If you use a construction loan, the lender will want plans, a budget, a draw schedule, inspections, and often a licensed GC. Ask early whether they allow owner-builders."
+  },
+  "workingBudget": 440000,
+  "currency": "USD",
+  "budgetExcludesLand": true,
+  "budgetIsTemplate": true,
+  "budgetNote": "The $440k figure is a teaching target for a modest custom home, excluding land you already own. Replace every line with your real numbers. It is not a bid.",
+  "risks": [
+    {
+      "id": "ahj-owner-builder",
+      "level": "high",
+      "title": "Jurisdiction may limit owner-builders",
+      "detail": "Some cities require a licensed GC, limit owner-builder permits to homesteads you will occupy, or require a test. Confirm with the building department before you spend on full construction documents."
+    },
+    {
+      "id": "insurance-gap",
+      "level": "high",
+      "title": "Insurance gap while acting as GC",
+      "detail": "Homeowner policies usually do not cover a house under construction. You typically need builder's risk, and if you have anyone on site who is not a fully insured sub, you may need a general liability policy and workers' compensation. Talk to a broker who does residential construction."
+    },
+    {
+      "id": "lender-rules",
+      "level": "high",
+      "title": "Construction lenders often dislike owner-builders",
+      "detail": "If you need a loan, ask the lender now. Many will only fund licensed GCs, or they will hold retainage and require vouchered draws."
+    },
+    {
+      "id": "scope-creep",
+      "level": "medium",
+      "title": "Selections made after bids lock the price",
+      "detail": "Owner-builders lose money when finishes are chosen after carpentry and MEP are contracted. Freeze a specifications sheet before you award trades."
+    },
+    {
+      "id": "sequence",
+      "level": "medium",
+      "title": "Wrong sequence creates rework",
+      "detail": "Inspections are hold points. Do not cover work that has not been signed off. Keep a single critical-path schedule and do not let a cheap early trade box in a later one."
+    }
+  ],
+  "cursorHowTo": [
+    "We got a plumbing bid from River City for $24,800, 10-day rough, includes fixtures allowance of $4,000.",
+    "Mark the land survey as scheduled for next Tuesday.",
+    "What do we still need before we can pull a building permit?",
+    "Log today: excavator on site, hit rock at 4 feet, waiting on a price to hammer.",
+    "Compare the two HVAC bids and tell us what is missing.",
+    "Raise the contingency after the soils report."
+  ]
+}

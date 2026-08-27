@@ -1,0 +1,24 @@
+[
+  {
+    "id": "log-001",
+    "date": "2026-08-27",
+    "weather": "n/a — desk day",
+    "crew": "owners only",
+    "summary": "Opened Owner's Desk. Confirmed we have the land and will GC the build ourselves, with Cursor as the project office.",
+    "workDone": [
+      "Created the project file",
+      "Set owner-builder as the delivery method",
+      "Loaded the preconstruction checklist"
+    ],
+    "delays": [],
+    "deliveries": [],
+    "visitors": [],
+    "photos": [],
+    "followUps": [
+      "Call the building department",
+      "Order survey",
+      "Confirm utility path"
+    ],
+    "author": "both"
+  }
+]

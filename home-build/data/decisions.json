@@ -1,0 +1,10 @@
+[
+  {
+    "id": "d-gc",
+    "date": "2026-08-27",
+    "title": "We will act as our own general contractor",
+    "detail": "Land is ours. We will owner-build, hire licensed trades, and run schedule, budget, and inspections from Owner's Desk in Cursor. We still hire licensed specialty trades and keep insurance current.",
+    "owners": ["you", "partner"],
+    "reversible": false
+  }
+]

@@ -1,0 +1,238 @@
+{
+  "municipality": "Town of Hammonton",
+  "county": "Atlantic County",
+  "state": "New Jersey",
+  "pinelands": true,
+  "codeEditionNoted": "Official AmLegal export of the Code of the Town of Hammonton, current through Ordinance 021-2024 (passed 10-28-2024). Stored at home-build/code/hammonton-code-through-021-2024.txt. AmLegal still warns the hosted copy may lag the clerk's certified book.",
+  "municipalCode": {
+    "file": "home-build/code/hammonton-code-through-021-2024.txt",
+    "currentThrough": "Ordinance 021-2024, passed 10-28-2024",
+    "containsLandDevelopment": false,
+    "note": "This download is the general Code (Chapters 1–275). Chapter 175 Land Development — zoning, Pinelands, lot size, septic dilution, wetlands — is a separate AmLegal volume and is not in this file. Zoning still controls whether you can put a house on the lot.",
+    "chaptersThatMatter": [
+      {
+        "id": "115",
+        "title": "Construction Codes, Uniform",
+        "takeaway": "Hammonton does not write its own building code. Chapter 115 creates the Building Department to enforce the New Jersey Uniform Construction Code (N.J.A.C. 5:23) at Town Hall. Permit fees are set by separate ordinance and must be paid before the permit issues (§ 115-2)."
+      },
+      {
+        "id": "137",
+        "title": "Fences and Barriers",
+        "takeaway": "A fence needs zoning approval before it goes up, with a sketch of the lot, setbacks, height, and materials. Face the finished side toward the neighbor. Gates may not swing over a sidewalk or street (§ 137-2, § 137-3)."
+      },
+      {
+        "id": "147",
+        "title": "Flood Hazard Areas",
+        "takeaway": "The Construction Official is the Floodplain Administrator. Any development in a flood hazard area needs a floodplain development permit in addition to the building permit. Permits expire if work does not start within 180 days (§ 147-14, § 147-15). Check the FIRM for the lot before design."
+      },
+      {
+        "id": "226",
+        "title": "Sewers",
+        "takeaway": "If a municipal sewer is within 200 feet of the lot line, a new house must connect (§ 226-28). A single-family home is one domestic consumer unit. The code lists a $2,000 connection fee per unit plus a lateral fee (4-inch listed at $500 minimum) — confirm current numbers with Public Utilities before you budget (§ 226-2)."
+      },
+      {
+        "id": "241",
+        "title": "Solid Waste / construction dumpsters",
+        "takeaway": "Construction waste over two cubic yards goes to a private hauler, not town collection (§ 241-46). Dumpsters need a Construction Office permit, sit on private property if at all possible, stay 10 feet from an abutting dwelling unless that neighbor signs off, and may remain on a new-house site from permit issuance until CO if they are on the lot (§ 241-48–50)."
+      },
+      {
+        "id": "247",
+        "title": "Streets, sidewalks, and road openings",
+        "takeaway": "Building a house generally requires you to build curbs and sidewalks on every public-road frontage at the same time. No CO until they are done, unless Planning/Zoning Board waives them. R-1/R-2/downtown/gateway are Area #1 (highest expectation). RR/REC are Area #3. If there is no established road grade, you sign a covenant that the town may install later at your expense (§ 247-24–27). Cutting a town road needs a street-opening permit, insurance, and restoration (§ 247-10–16)."
+      },
+      {
+        "id": "267",
+        "title": "Trees",
+        "takeaway": "Clearing a vacant lot for a new house requires a tree-removal permit with a wooded-area sketch, 15-inch+ trees mapped, wetlands, grading, and three copies to the Environmental Commission before development or Planning Board approval (§ 267-11.C). Street trees and town trees need Environmental Commission approval. Developed lots: permit to remove any 20-inch tree, or 10+ trees of 7 inches per acre."
+      },
+      {
+        "id": "275",
+        "title": "Water",
+        "takeaway": "If a municipal water main is within 200 feet and there is no on-site well, a new house must connect (§ 275-2.1). The code lists a $1,500 connection fee per unit plus tap charges (1-inch listed at $725 plus meter and road restoration) — confirm current fees (§ 275-3)."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Hammonton Code of Ordinances (AmLegal)",
+      "url": "https://codelibrary.amlegal.com/codes/hammonton/latest/hammonton_nj/0-0-0-1"
+    },
+    {
+      "title": "Chapter 115 — Construction Codes, Uniform",
+      "url": "https://codelibrary.amlegal.com/codes/hammonton/latest/hammonton_nj/0-0-0-2394"
+    },
+    {
+      "title": "Chapter 175 — Land Development",
+      "url": "https://codelibrary.amlegal.com/codes/hammonton/latest/hammonton_nj/0-0-0-11992"
+    },
+    {
+      "title": "Town Construction Office",
+      "url": "https://townofhammonton.org/construction/"
+    },
+    {
+      "title": "N.J.A.C. 5:23-2.15 Construction permits — application",
+      "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-5-23-2-15"
+    }
+  ],
+  "whatThisCodeIs": [
+    "The file you sent is the Code of the Town of Hammonton (general ordinances, Chapters 1–275), current through Ordinance 021-2024. It is local law. It is not the International Residential Code and it is not a substitute for the New Jersey Uniform Construction Code.",
+    "How the house is built (foundations, framing, wiring, plumbing, energy) is the statewide Uniform Construction Code, N.J.A.C. 5:23, enforced in Hammonton by the Building Department under Chapter 115.",
+    "Whether and where you may put a house (zone, lot size, setbacks, Pinelands, septic, wetlands, grading) is Chapter 175 Land Development, plus county health and the Pinelands Comprehensive Management Plan.",
+    "Hammonton sits in the Pinelands. A vacant lot that looks buildable on a tax map can still be blocked by management area, wetlands buffers, nitrate dilution, or cultural-housing rules. Zone the lot before you design the house."
+  ],
+  "ownerBuilder": {
+    "summary": "New Jersey lets the owner of a single-family dwelling they will occupy act as their own contractor. Hammonton enforces that through the UCC application, not through a separate owner-builder license.",
+    "canPullPermit": true,
+    "canPrepareOwnPlans": true,
+    "planCaveat": "N.J.A.C. 5:23-2.15 lets a single-family homeowner personally prepare plans for their own private residence if they submit an affidavit and the construction official finds the plans legible and complete. Hammonton's own basement handout is blunt: contractors cannot prepare those owner plans; owner-drawn work must be near professional quality. Structural engineering is still a PE stamp in the real world, and flood V-zone work cannot use the homeowner-plan exception.",
+    "licensedTrades": "Plumbing, electrical, and HVAC/refrigeration must be done by licensed people — except a single-family homeowner working on their own dwelling (N.J.A.C. 5:23-2.15(b)2.i). Hiring unlicensed help under a homeowner permit is the usual way this goes wrong.",
+    "newHomeWarranty": "If you build in whole or in part as owner, you file a DCA affidavit that work you (or a sub under your supervision) perform is not covered by the New Home Warranty and Builder's Registration Act, and you must disclose that to a buyer for 10 years after CO.",
+    "applicationBoxes": "On the UCC Construction Permit folder: owner in fee; check that a new private residence will be constructed for your own occupancy; check which work you will personally perform (building / fire / electrical / plumbing). Licensed trades seal their own technical sections."
+  },
+  "sequence": [
+    "Identify block/lot, zoning district, Pinelands management area, wetlands, sewer vs septic, and public water vs well. Pull the town zoning map and a current survey.",
+    "If the house does not meet bulk standards, stop and talk to Zoning (Frank Sacco) and possibly the Joint Land Use Board. Variances in several residential districts can trigger Pinelands Development Credits.",
+    "Zoning permit first. Hammonton will not take a construction permit packet until the zoning permit is obtained and paid.",
+    "Prior approvals as needed: Atlantic County Health (septic), well permit, Pinelands notice/review, soil conservation, driveway/entrance, tree removal, NJ American Water or municipal water/sewer taps.",
+    "UCC construction permit: building + electrical + plumbing + fire protection technical sections as applicable. Submit one original and two photocopies. Raised seals must appear on all three, not photocopied seals.",
+    "Inspections in writing 24–36 hours ahead through Kim Maclane. No same-day. Framing is after roughs pass. Do not occupy without finals and a Certificate of Occupancy."
+  ],
+  "office": {
+    "name": "Hammonton Construction Department",
+    "address": "Hammonton Town Hall, 2nd floor, 100 Central Ave., Hammonton, NJ 08037",
+    "hours": "Monday–Friday, 9:00 a.m. to 4:30 p.m.",
+    "mainPhone": "609-567-4300 ext. 108",
+    "people": [
+      {
+        "name": "Gus Morganti",
+        "role": "Construction & Building Official",
+        "phone": "609-567-4300 ext. 108",
+        "email": "amorganti@townofhammonton.org"
+      },
+      {
+        "name": "Kim Maclane",
+        "role": "Technical Assistant — schedule inspections",
+        "phone": "609-567-4300 ext. 108",
+        "email": "kmaclane@townofhammonton.org"
+      },
+      {
+        "name": "Frank Sacco",
+        "role": "Department Head, Code Enforcement & Zoning Officer",
+        "phone": "609-567-4300 ext. 168",
+        "email": "fsacco@townofhammonton.org"
+      },
+      {
+        "name": "Mark Rogers",
+        "role": "Housing Official, Property Maintenance & Zoning Officer",
+        "phone": "609-567-4300 ext. 109",
+        "email": "mrogers@townofhammonton.org"
+      },
+      {
+        "name": "Shelly DiChurch",
+        "role": "Joint Land Use Board Secretary",
+        "phone": "609-567-4300 ext. 110",
+        "email": "sdichurch@townofhammonton.org"
+      },
+      {
+        "name": "Les Templeton",
+        "role": "Plumbing & Mechanical Subcode Official",
+        "phone": "609-567-4300 ext. 108",
+        "email": ""
+      },
+      {
+        "name": "Edwin Negroni",
+        "role": "Electrical Inspector",
+        "phone": "609-567-4300 ext. 108",
+        "email": ""
+      },
+      {
+        "name": "Michael Ruberton",
+        "role": "Fire Official, Bureau of Fire Prevention",
+        "phone": "609-567-4300 ext. 111",
+        "email": "mruberton@townofhammonton.org"
+      }
+    ]
+  },
+  "inspections": {
+    "how": "Download Construction Department Request for Inspection, complete it, and contact Kim Maclane at least 24 to 36 hours ahead. Written notice is also what N.J.A.C. 5:23-2.18 requires (at least 24 hours). Same-day is not available.",
+    "occupancy": "A dwelling may not be occupied, and installed equipment may not be used, until final inspection and a Certificate of Occupancy. The town says failure to call inspections can result in a fine.",
+    "typicalResidential": [
+      "Temporary electric (if a temp pole)",
+      "Footing — trenches open, no pour until signed",
+      "Foundation / slab; underground plumbing before slab",
+      "Foundation location survey to Construction Official and Town Engineer after foundation walls (UCC + § 175-112.1)",
+      "Rough plumbing (including venting, waste, and gas pressure test as applicable)",
+      "Rough mechanical",
+      "Rough electrical",
+      "Framing — after all rough inspections are approved (Hammonton basement handout is explicit on this order)",
+      "Insulation / energy; draft stopping; above-ceiling building and electric if used",
+      "Finals: building, electric, plumbing, fire",
+      "As-built / final survey on file at least 14 days before you ask for CO"
+    ]
+  },
+  "zoningAndLand": {
+    "zoningPermitFirst": true,
+    "zoningMap": "https://townofhammonton.org/land-use-board/",
+    "jointLandUseBoard": "First and third Wednesday, 7:00 p.m., Council Chambers, 100 Central Ave. Completeness checked by the Board Secretary. Submit at least 21 days before a meeting (confirm current instructions).",
+    "parking": "Two off-street spaces per single-family detached dwelling (§ 175-113 / parking standards).",
+    "lotFrontage": "Generally at least 50 feet of frontage on an accepted street unless the district says otherwise (§ 175-113.C).",
+    "undersizedLots": "Some vacant lots in RR, R-1, R-2, R-3 existing when the chapter was adopted may still take a construction permit for one single-family house if they have ≥50 ft frontage, ≥6,000 sf, 40% max coverage, 30 ft front/rear or match neighbors, 10 ft sides, and public sewer and water (§ 175-113.G).",
+    "grading": "Residential lots ≤1 acre generally need an individual lot grading plan before a building permit unless the Construction Official/Engineer says otherwise. Lots >1 acre are exempt unless they call for one. Top of block must be ≥8 inches above highest adjacent grade. Foundation location survey after walls. As-built 14 days before CO (§ 175-112.1).",
+    "wetlands": "Development is prohibited in wetlands and wetland transition areas except listed exceptions. Other development generally needs a showing of no significant adverse impact if within 300 feet of wetlands (§ 175-140).",
+    "scenicCorridors": "In Preservation Area and Forest Area, most public paved roads are scenic corridors with a 200-foot setback from centerline unless environmental constraints or an existing development pattern allow less (§ 175-141.D).",
+    "treeRemoval": "Tree removal needs an Environmental Commission application, dropped at the Municipal Clerk, Town Hall 3rd floor.",
+    "dumpster": "Permit required. Prefer private property ($25). Street placement ($200) needs Police Chief review (§ 241-50A).",
+    "districts": [
+      {
+        "id": "R-2",
+        "name": "Residential-2",
+        "notes": "Single-family detached: 12,500 sf min, 80 ft width, 30 ft front, 10 ft each side, 30 ft rear. Must have access to public utilities (§ 175-152)."
+      },
+      {
+        "id": "R-3",
+        "name": "Residential-3",
+        "notes": "No dwelling on less than 1.5 acres unless served by a centralized wastewater plant. With public sewer, single-family: 25,000 sf, 120 ft width, 40% coverage (§ 175-153). Active agriculture next door can require a 50 ft (or 100 ft to AP) planted buffer."
+      },
+      {
+        "id": "RR",
+        "name": "Rural Residential",
+        "notes": "Large-lot district. Confirm current bulk in § 175-150. Accessory structures capped at 1,000 sf cumulative (§ 175-87)."
+      },
+      {
+        "id": "R-1",
+        "name": "Residential-1",
+        "notes": "Confirm current bulk in § 175-151. Accessory structures capped at 400 sf cumulative with R-2."
+      },
+      {
+        "id": "FA",
+        "name": "Forest Area",
+        "notes": "Pinelands Forest. New dwellings are tightly limited (often 3.2-acre cultural-housing path, density transfer, or specific blocks). Scenic 200 ft corridor setbacks may apply. Read § 175-147 and § 175-145.G–K before assuming the lot is buildable."
+      },
+      {
+        "id": "PA-AP",
+        "name": "Preservation / Agricultural Production",
+        "notes": "Not ordinary building lots. PDC sending areas. Cultural housing and 3.2-acre family rules are narrow and fact-specific (§ 175-145)."
+      }
+    ]
+  },
+  "pinelandsAndSeptic": {
+    "commissionNotice": "Applications for development in the Pinelands Area require Pinelands Commission notice (typically at least five days before a hearing) and follow § 175-60. There is a dedicated procedure for single-family dwellings at § 175-61.",
+    "pdcOnVariance": "If you need a density or lot-area variance in RR, R-1, R-2, R-3 and several other districts, Pinelands development credits may be required for the extra units/lots (§ 175-145.E(12)).",
+    "septic": "On-site septic must keep nitrate/nitrogen at or below 2 ppm using the Pinelands dilution model (Dec 1993). Seasonal high water table at least 5 feet. Potable wells generally cased to 100 feet (50 feet if an impermeable clay aquiclude). Technology must be NJDEP-approved. Atlantic County Health signs off before Hammonton will review a construction permit that adds septic flow.",
+    "waterSaving": "Water-saving toilets, showers, and faucets are required in all new development (§ 175-137.E)."
+  },
+  "uccPacket": {
+    "copies": "One original and two photocopies of each completed form. Raised professional seals must be on all three copies — a photocopy of a seal is not enough. Incomplete packets are held.",
+    "subcodes": "New single-family (use groups R-3 / R-5) typically needs building, electrical, plumbing, and fire-protection technical sections. Download the town R3–R5 permit matrix and 'How many subcode technical sections do I need to submit?'",
+    "priorApprovals": "The UCC application must state that required State, county, and local prior approvals have been given (N.J.A.C. 5:23-2.15(a)5). In Hammonton that starts with the zoning permit."
+  },
+  "openQuestionsForTheLot": [
+    "Block and lot numbers",
+    "Zoning district from the official map",
+    "Pinelands management area",
+    "Public sewer and water, or septic and well",
+    "Wetlands, flood hazard, and wetlands within 300 feet",
+    "Whether the lot is undersized or needs a variance / JLUB",
+    "Whether you will personally perform electrical or plumbing, or hire licensed trades"
+  ]
+}
