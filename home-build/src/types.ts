@@ -57,6 +57,65 @@ export interface Project {
   cursorHowTo: string[];
 }
 
+export interface SiteFile {
+  helps: boolean;
+  oneLiner: string;
+  status: string;
+  disclaimer: string;
+  parcel: {
+    ownerOfRecord: string;
+    taxAddress: string;
+    surveyTitleAddress: string;
+    addressNote: string;
+    municipality: string;
+    county: string;
+    state: string;
+    block: string;
+    lot: string;
+    municode: string;
+    deedBook: string;
+    deedPage: string;
+    ownerMail: string;
+    taxClass: string;
+    acresGross: number;
+    acresNet: number;
+    acresSource: string;
+    zoningDistrict: string;
+    pinelandsManagementArea: string;
+  };
+  survey: {
+    firm: string;
+    firmAddress: string;
+    phone: string;
+    pls: string;
+    license: string;
+    coa: string;
+    job: string;
+    drawnBy: string;
+    checkedBy: string;
+    fieldDate: string;
+    planDate: string;
+    sheet: string;
+    scale: string;
+    datum: string;
+    file: string;
+    preview: string;
+    certifiedTo: string;
+    notesOnSheet: string[];
+  };
+  whatTheSheetShows: string[];
+  constraints: {
+    id: string;
+    level: "high" | "medium" | "low";
+    title: string;
+    detail: string;
+  }[];
+  neighbors: { parcel: string; address: string; note: string }[];
+  sources: { title: string; url: string | null; file?: string }[];
+  stillMissing: string[];
+  doNotDoYet: string[];
+}
+
 export interface ActionItem {
   id: string;
   title: string;

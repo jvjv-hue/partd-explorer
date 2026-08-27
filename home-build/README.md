@@ -12,7 +12,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:5173 — Command, Hammonton code digest, schedule, budget, trades, permits, log, playbook.
+Open http://localhost:5173 — Command, **The lot** (SNS survey), Hammonton code digest, schedule, budget, trades, permits, log, playbook.
 
 ## How you actually run the job from Cursor
 
@@ -22,8 +22,10 @@ The town code export is in `code/hammonton-code-through-021-2024.txt` (general o
 
 ## First facts for Hammonton
 
+The lot is **351 N Myrtle St, Block 5602 Lot 2.03** (~95 net acres, vacant wooded). SNS survey sheet 1 is in `survey/`. Sheet 2 is missing. Wetlands + 300-foot buffer + floodplain control siting. Zoning permit before any construction permit.
+
 1. Zoning permit before any construction permit.
-2. If sewer or water is within 200 feet of the lot line, you generally must connect.
+2. If sewer or water is within 200 feet of the lot line, you generally must connect. Tax overlay currently says this parcel is **not** in a sewer service area — confirm in writing.
 3. New houses usually owe curbs and sidewalks unless the Planning/Zoning Board waives them.
-4. Clearing a vacant lot needs a tree-removal permit.
+4. Clearing a vacant lot needs a tree-removal permit. Do not clear this tract until wetlands/flood are plotted.
 5. You can owner-build a house you will occupy; plumbing/electrical/HVAC you do not personally perform must be licensed.

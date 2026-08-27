@@ -7,7 +7,7 @@ alwaysApply: false
 When the user discusses the house, land, Hammonton, permits, or acting as GC:
 
 - Edit files under `home-build/data/`.
-- Apply the digest in `home-build/data/jurisdiction.json`.
+- Apply the digest in `home-build/data/jurisdiction.json` and the lot file `home-build/data/site.json`.
 - The town code export is `home-build/code/hammonton-code-through-021-2024.txt`. Chapter 175 (zoning/Pinelands) is a separate volume.
-- Zoning permit before UCC. Sewer/water within 200 feet generally must connect. Tree permit before clearing a vacant lot. Curbs/sidewalks with a new house unless the Board waives.
+- Lot on file: 351 N Myrtle St, Block 5602 Lot 2.03. SNS sheet 1 only. Wetlands + 300' buffer + floodplain before any house sketch. Zoning permit before UCC.
 - Do not give legal advice as if you were the building official. The Construction Official and the certified code at the Town Clerk win.

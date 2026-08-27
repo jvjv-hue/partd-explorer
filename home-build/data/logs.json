@@ -20,5 +20,33 @@
       "Confirm utility path"
     ],
     "author": "both"
+  },
+  {
+    "id": "log-002",
+    "date": "2026-08-27",
+    "weather": "n/a — desk day",
+    "crew": "owners only",
+    "summary": "Filed SNS survey sheet 1 of 2 (job 26-244) for Block 5602 Lot 2.03 — vacant wooded ~95-acre tract on N Myrtle with wetlands flags, a 300-foot wetlands buffer, and Great Swamp Branch. Sheet 2 is still missing.",
+    "workDone": [
+      "Identified parcel as Block 5602 Lot 2.03, tax address 351 N Myrtle St (survey title block says 1351 — to confirm)",
+      "Read 96.050± ac gross / 94.968± ac net, vacant wooded lot",
+      "Noted wetlands line WL-A1–A26, 300' wetlands buffer, Great Swamp Branch, Myrtle 50' ROW, MATCHLINE",
+      "Pulled NJParcels: QFARM + vacant land; ~61.62 ac FEMA Zone A; not in a sewer service area"
+    ],
+    "delays": [
+      "Cannot site a house until sheet 2 and a buildable-envelope overlay exist"
+    ],
+    "deliveries": [
+      "SNS sheet 1 PDF (26-244-EXISTING-DWELLINGS)"
+    ],
+    "visitors": [],
+    "photos": [],
+    "followUps": [
+      "Request sheet 2 and CAD from SNS",
+      "Walk the survey to Frank Sacco",
+      "Confirm sewer/water with Public Utilities",
+      "Pull FIRM"
+    ],
+    "author": "both"
   }
 ]

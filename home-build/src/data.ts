@@ -8,6 +8,7 @@ import trades from "@data/trades.json";
 import permits from "@data/permits.json";
 import playbook from "@data/playbook.json";
 import jurisdiction from "@data/jurisdiction.json";
+import site from "@data/site.json";
 import type {
   ActionItem,
   Budget,
@@ -18,6 +19,7 @@ import type {
   PlaybookChapter,
   Project,
   Schedule,
+  SiteFile,
   Trade,
 } from "./types";
 
@@ -32,4 +34,5 @@ export const data = {
   permits: permits as PermitsFile,
   playbook: playbook as PlaybookChapter[],
   jurisdiction: jurisdiction as Jurisdiction,
+  site: site as SiteFile,
 };

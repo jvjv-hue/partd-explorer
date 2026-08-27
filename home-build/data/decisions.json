@@ -6,5 +6,13 @@
     "detail": "Land is ours. We will owner-build, hire licensed trades, and run schedule, budget, and inspections from Owner's Desk in Cursor. We still hire licensed specialty trades and keep insurance current.",
     "owners": ["you", "partner"],
     "reversible": false
+  },
+  {
+    "id": "d-survey-1",
+    "date": "2026-08-27",
+    "title": "SNS survey sheet 1 is the site file now",
+    "detail": "Job 26-244, Howard A. Transue PLS, field 3 Aug 2026 / plan 7 Aug 2026. Block 5602 Lot 2.03, 96.050± ac gross / 94.968± ac net, vacant wooded. House siting waits on sheet 2 plus a wetlands/flood/setback envelope. Do not clear.",
+    "owners": ["you", "partner"],
+    "reversible": false
   }
 ]

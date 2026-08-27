@@ -8,7 +8,7 @@
       "status": "in-progress",
       "targetStart": null,
       "targetEnd": null,
-      "holdPoint": "Do not hire an architect for full CDs until AHJ, utilities, and a budget ceiling are known.",
+      "holdPoint": "Do not hire an architect for full CDs until the buildable envelope, zoning district, utilities, and a budget ceiling are known.",
       "tasks": [
         {
           "id": "t-ahj",
@@ -18,7 +18,13 @@
         },
         {
           "id": "t-survey",
-          "title": "Boundary + topo survey",
+          "title": "Boundary + topo survey (sheet 1 on file; sheet 2 outstanding)",
+          "status": "in-progress",
+          "critical": true
+        },
+        {
+          "id": "t-envelope",
+          "title": "Plot buildable envelope (wetlands, 300' buffer, flood, setbacks)",
           "status": "not-started",
           "critical": true
         },

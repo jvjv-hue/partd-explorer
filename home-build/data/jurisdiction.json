@@ -90,7 +90,7 @@
     "applicationBoxes": "On the UCC Construction Permit folder: owner in fee; check that a new private residence will be constructed for your own occupancy; check which work you will personally perform (building / fire / electrical / plumbing). Licensed trades seal their own technical sections."
   },
   "sequence": [
-    "Identify block/lot, zoning district, Pinelands management area, wetlands, sewer vs septic, and public water vs well. Pull the town zoning map and a current survey.",
+    "SNS sheet 1 is on file for Block 5602 Lot 2.03 (351 N Myrtle / survey title 1351). Get sheet 2, confirm zoning district and Pinelands area with Frank Sacco, and plot the buildable envelope (wetlands + 300' buffer + flood + setbacks) before schematic design.",
     "If the house does not meet bulk standards, stop and talk to Zoning (Frank Sacco) and possibly the Joint Land Use Board. Variances in several residential districts can trigger Pinelands Development Credits.",
     "Zoning permit first. Hammonton will not take a construction permit packet until the zoning permit is obtained and paid.",
     "Prior approvals as needed: Atlantic County Health (septic), well permit, Pinelands notice/review, soil conservation, driveway/entrance, tree removal, NJ American Water or municipal water/sewer taps.",
@@ -227,12 +227,13 @@
     "priorApprovals": "The UCC application must state that required State, county, and local prior approvals have been given (N.J.A.C. 5:23-2.15(a)5). In Hammonton that starts with the zoning permit."
   },
   "openQuestionsForTheLot": [
-    "Block and lot numbers",
-    "Zoning district from the official map",
-    "Pinelands management area",
-    "Public sewer and water, or septic and well",
-    "Wetlands, flood hazard, and wetlands within 300 feet",
-    "Whether the lot is undersized or needs a variance / JLUB",
+    "Official zoning district and Pinelands management area (still TBD)",
+    "Survey sheet 2 of 2",
+    "Whether a current NJDEP LOI exists",
+    "FIRM panel and whether a house pad can sit outside Zone A",
+    "Sewer/water in Myrtle or Pine — written confirmation (tax overlay says not in a sewer service area)",
+    "Buildable envelope exhibit from SNS or civil/wetlands",
+    "QFARM rollback if the house comes off farmland assessment",
     "Whether you will personally perform electrical or plumbing, or hire licensed trades"
   ]
 }

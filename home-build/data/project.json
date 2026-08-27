@@ -6,7 +6,7 @@
   "owners": [
     {
       "id": "you",
-      "name": "You",
+      "name": "James Vincenzo Penza",
       "role": "Owner-builder / GC",
       "focus": "Contracts, money, schedule, inspections"
     },
@@ -22,19 +22,19 @@
   "currentPhaseId": "preconstruction",
   "land": {
     "status": "owned",
-    "address": "TBD — add the street or legal description in Hammonton, NJ",
-    "parcel": "",
-    "acres": null,
+    "address": "351 N Myrtle St, Hammonton, NJ 08037",
+    "parcel": "Block 5602, Lot 2.03 (municode 0113)",
+    "acres": 94.968,
     "jurisdiction": "Town of Hammonton, Atlantic County, New Jersey (Pinelands Town)",
-    "zoning": "TBD — confirm district on the town zoning map before design",
+    "zoning": "TBD — confirm district on the official Hammonton zoning map (Frank Sacco). Do not guess from the tax map.",
     "utilities": {
-      "power": "unknown",
-      "water": "unknown",
-      "sewer": "unknown",
-      "gas": "unknown",
+      "power": "Overhead along Myrtle Street (poles on SNS sheet 1). Provider not confirmed.",
+      "water": "Unknown. If a municipal main is within 200 feet of the lot line and there is no well, Hammonton requires connection.",
+      "sewer": "NJParcels: not in a sewer service area. Likely Pinelands septic unless Public Utilities shows a main within 200 feet of a lot line.",
+      "gas": "Unknown. NJParcels lists no gas provider.",
       "internet": "unknown"
     },
-    "notes": "Land is in Hammonton. Zoning permit is required before any UCC construction permit. Confirm district, Pinelands management area, wetlands within 300 feet, and sewer vs septic before hiring an architect for full CDs."
+    "notes": "SNS survey sheet 1 (job 26-244, 7 Aug 2026): vacant wooded lot, 96.050± ac gross / 94.968± ac net. Title block says 1351 N. Myrtle Street; tax records say 351 — confirm with the surveyor. Wetlands flags WL-A1–A26, labeled 300' wetlands buffer, Great Swamp Branch, MATCHLINE to missing sheet 2. FEMA overlay: ~61.62 ac in Zone A. Zoning permit still required before UCC. Do not site or clear until a buildable envelope is plotted. Full digest in site.json."
   },
   "financing": {
     "type": "TBD",
@@ -47,6 +47,12 @@
   "budgetIsTemplate": true,
   "budgetNote": "The $440k figure is a teaching target for a modest custom home, excluding land you already own. Replace every line with your real numbers. It is not a bid.",
   "risks": [
+    {
+      "id": "buildable-envelope",
+      "level": "high",
+      "title": "Most of this tract is not a house pad",
+      "detail": "Sheet 1 already shows wetlands flags, a 300-foot wetlands buffer, and Great Swamp Branch. FEMA overlay puts roughly 62 acres in Zone A. The house, septic, well, and driveway only fit on remaining upland. Do not pay for full CDs until a civil/wetlands person plots that envelope — including missing sheet 2."
+    },
     {
       "id": "ahj-owner-builder",
       "level": "high",
@@ -79,11 +85,11 @@
     }
   ],
   "cursorHowTo": [
+    "SNS just emailed survey sheet 2 — file it and update the envelope notes.",
+    "Frank Sacco says the zoning district is ___ ; write that on the lot.",
+    "Public Utilities confirmed no sewer in Myrtle; we are on Pinelands septic.",
+    "What do we still need before we can pull a zoning permit?",
     "We got a plumbing bid from River City for $24,800, 10-day rough, includes fixtures allowance of $4,000.",
-    "Mark the land survey as scheduled for next Tuesday.",
-    "What do we still need before we can pull a building permit?",
-    "Log today: excavator on site, hit rock at 4 feet, waiting on a price to hammer.",
-    "Compare the two HVAC bids and tell us what is missing.",
-    "Raise the contingency after the soils report."
+    "Log today: excavator on site, hit rock at 4 feet, waiting on a price to hammer."
   ]
 }

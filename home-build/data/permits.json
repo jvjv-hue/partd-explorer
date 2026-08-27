@@ -31,7 +31,7 @@
       "submitted": null,
       "issued": null,
       "expires": null,
-      "notes": "Required only if the lot is in a flood hazard area. Separate from the building permit. Starts expire at 180 days."
+      "notes": "Likely in play. NJParcels FEMA overlay: ~61.62 acres (stated as 71.38% of the property) in Zone A. Required if the house, driveway, or septic is in a flood hazard area. Separate from the building permit. Starts expire at 180 days."
     },
     {
       "id": "p-tree",
@@ -41,7 +41,7 @@
       "submitted": null,
       "issued": null,
       "expires": null,
-      "notes": "Required before clearing a vacant lot. Map wooded areas, 15-inch+ trees, wetlands, grading. Three copies. $50 review fee. Do this before site work."
+      "notes": "Required before clearing this vacant wooded ~95-acre lot. Map wooded areas, 15-inch+ trees, wetlands, grading. Three copies. $50 review fee. Do this before a construction entrance or any cutting."
     },
     {
       "id": "p-septic",
@@ -51,7 +51,7 @@
       "submitted": null,
       "issued": null,
       "expires": null,
-      "notes": "If a municipal sewer is within 200 feet of the lot line, a new house must connect (§ 226-28). Code lists $2,000/unit connection plus lateral — confirm current fees. If no sewer: Pinelands septic + County Health before UCC review."
+      "notes": "NJParcels: not in a sewer service area — plan on Pinelands septic + Atlantic County Health unless Public Utilities shows a main within 200 feet of a lot line (§ 226-28). Code lists $2,000/unit plus lateral — confirm current fees."
     },
     {
       "id": "p-well",
@@ -71,7 +71,7 @@
       "submitted": null,
       "issued": null,
       "expires": null,
-      "notes": "New houses generally must install curbs/sidewalks on public-road frontage before CO, unless the Board waives. Include curb plans with the building permit."
+      "notes": "Myrtle Street plus a second 50-foot road at the P.O.B. New houses generally must install curbs/sidewalks on public-road frontage before CO, unless the Board waives. Ask early — rural frontage often still needs a waiver on paper."
     },
     {
       "id": "p-dumpster",
@@ -131,7 +131,37 @@
       "submitted": null,
       "issued": null,
       "expires": null,
-      "notes": "Needed before heavy trucks if the entrance is on a public road."
+      "notes": "Needed before heavy trucks if the entrance is on a public road. Do not cut a driveway through wetlands or the 300-foot buffer."
+    },
+    {
+      "id": "p-wetlands",
+      "name": "NJDEP wetlands / LOI / transition area",
+      "agency": "NJDEP Land Resource Protection + Pinelands Commission",
+      "status": "not-started",
+      "submitted": null,
+      "issued": null,
+      "expires": null,
+      "notes": "Sheet 1 already flags wetlands (WL-A1–A26) and a 300' buffer. Ask SNS if an LOI exists. No clearing or pad in wetlands or transition area without the right NJDEP instrument. Hammonton § 175-140 also applies."
+    },
+    {
+      "id": "p-fha",
+      "name": "NJDEP Flood Hazard Area (if pad is in FHA)",
+      "agency": "NJDEP (N.J.A.C. 7:13) in addition to Hammonton Ch. 147",
+      "status": "not-started",
+      "submitted": null,
+      "issued": null,
+      "expires": null,
+      "notes": "Great Swamp Branch plus Zone A overlay. Riparian zone (often 150 feet, resource-value dependent) can control even when the house is 'only' near the stream. Confirm after FIRM + envelope."
+    },
+    {
+      "id": "p-pinelands",
+      "name": "Pinelands notice / application",
+      "agency": "Pinelands Commission via Hammonton § 175-60 / § 175-61",
+      "status": "not-started",
+      "submitted": null,
+      "issued": null,
+      "expires": null,
+      "notes": "Hammonton is a Pinelands Town. Single-family dwellings have a dedicated procedure at § 175-61. Do not skip Commission notice because this is an owner-builder job."
     }
   ],
   "inspections": [

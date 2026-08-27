@@ -8,6 +8,7 @@ import {
   PermitsPage,
   PlaybookPage,
   SchedulePage,
+  SitePage,
   TradesPage,
 } from "./pages/AllPages";
 
@@ -16,6 +17,7 @@ export default function App() {
     <Routes>
       <Route element={<Layout />}>
         <Route path="/" element={<CommandPage />} />
+        <Route path="/site" element={<SitePage />} />
         <Route path="/hammonton" element={<HammontonPage />} />
         <Route path="/schedule" element={<SchedulePage />} />
         <Route path="/budget" element={<BudgetPage />} />

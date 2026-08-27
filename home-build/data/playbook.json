@@ -6,7 +6,7 @@
     "sections": [
       {
         "heading": "What this download covers",
-        "body": "UCC enforcement (Ch. 115), fences (137), flood (147), sewers (226), dumpsters (241), curbs/sidewalks and street openings (247), trees (267), and water (275). Tell Cursor the block/lot and whether sewer and water are in the street, and it should apply these sections."
+        "body": "UCC enforcement (Ch. 115), fences (137), flood (147), sewers (226), dumpsters (241), curbs/sidewalks and street openings (247), trees (267), and water (275). The lot is now known: Block 5602 Lot 2.03, 351 N Myrtle. Apply flood, tree, and 200-foot sewer/water rules against that parcel — and read site.json before you design."
       },
       {
         "heading": "What it does not cover",
@@ -15,6 +15,25 @@
       {
         "heading": "Order of permits",
         "body": "Tree permit before you clear. Zoning permit before UCC. Floodplain permit if the FIRM says so. Sewer/water connection or septic/well as prior approvals. Curbs and sidewalks with the house unless the Board waives. Dumpster permit when the can shows up."
+      }
+    ]
+  },
+  {
+    "id": "this-lot",
+    "title": "This lot — 351 N Myrtle",
+    "lead": "The survey turned a generic owner-builder plan into a site-specific problem: find the upland, then design the house.",
+    "sections": [
+      {
+        "heading": "What sheet 1 already proved",
+        "body": "Block 5602 Lot 2.03 is a vacant wooded tract, 96.050± acres gross / 94.968± acres net. SNS flagged wetlands (WL-A1–A26), drew a 300-foot wetlands buffer, and showed Great Swamp Branch. Neighboring houses on Lot 2.02 are approximate. Sheet 2 is not on file."
+      },
+      {
+        "heading": "Order of design",
+        "body": "Envelope first (wetlands, 300-foot buffer, flood, setbacks, septic isolation). Then a modest program that fits that pad. Then schematic. Full CDs last. Zoning and Pinelands sit on top of all of it."
+      },
+      {
+        "heading": "Do not clear",
+        "body": "Tree permit, wetlands/LOI, flood, and zoning all come before a construction entrance. The Myrtle frontage is not automatically the house site — that is where the flags and buffer are."
       }
     ]
   },
@@ -75,7 +94,7 @@
       },
       {
         "heading": "Week 2–6 — the lot tells the truth",
-        "body": "Survey (boundary + topo). Soils or perc. Utility letters for power, water, sewer or septic, gas, fiber. Walk the easements. Find wetlands, floodplain, well setbacks, and the driveway sight line. A pretty house on the wrong pad is an expensive shed."
+        "body": "You now have SNS sheet 1 for 351 N Myrtle (Block 5602 Lot 2.03): ~95 net acres, vacant and wooded, wetlands flagged, 300-foot buffer drawn, Great Swamp Branch on the east side, ~62 acres in FEMA A Zone on the tax overlay. Next: sheet 2, zoning district, FIRM, sewer/water letters, and a plotted pad. A pretty house on the wrong side of that buffer is an expensive shed."
       },
       {
         "heading": "Week 4–12 — design with a ceiling",

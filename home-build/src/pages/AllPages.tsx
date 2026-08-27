@@ -3,38 +3,45 @@ import { data } from "../data";
 import { budgetTotals, daysOnJob, money, ownerLabel, statusLabel } from "../lib";
 
 export function CommandPage() {
-  const { project, actions, risks, jurisdiction } = {
+  const { project, actions, risks, site } = {
     project: data.project,
     actions: data.actions,
     risks: data.project.risks,
-    jurisdiction: data.jurisdiction,
+    site: data.site,
   };
   const totals = budgetTotals(data.budget);
   const phase = data.schedule.phases.find((p) => p.id === project.currentPhaseId);
+  const nowActions = actions.filter((a) => a.status === "open" && a.priority === "now");
   return (
     <>
       <p className="page-kicker">Command</p>
       <h2 className="page-title">You are the general contractor.</h2>
       <p className="lede">
         {project.tagline} Day {daysOnJob(project.startedOn)}. Current phase:{" "}
-        {phase?.name ?? project.currentPhaseId}. Land is in Hammonton —{" "}
-        <Link to="/hammonton">read the town code digest</Link> before you design.
+        {phase?.name ?? project.currentPhaseId}. The lot is{" "}
+        <Link to="/site">{site.parcel.taxAddress}</Link> — {site.parcel.acresNet} net acres, vacant and wooded.{" "}
+        {site.oneLiner}
       </p>
       <div className="grid grid-3">
+        <div className="card">
+          <div className="pill now">The lot</div>
+          <p className="stat">
+            {site.parcel.acresNet.toFixed(1)} ac
+          </p>
+          <p className="muted">
+            Block {site.parcel.block} Lot {site.parcel.lot}. SNS sheet 1 on file; sheet 2 missing.{" "}
+            <Link to="/site">Open the survey digest</Link>.
+          </p>
+        </div>
         <div className="card">
           <div className="pill">Working budget</div>
           <p className="stat">{money(totals.estimate)}</p>
           <p className="muted">{project.budgetNote}</p>
         </div>
         <div className="card">
-          <div className="pill now">Open actions</div>
-          <p className="stat">{actions.filter((a) => a.status === "open").length}</p>
-          <p className="muted">First calls: Construction ext. 108, zoning map, sewer/water in the street.</p>
-        </div>
-        <div className="card">
-          <div className="pill">Code on file</div>
-          <p className="stat">021-2024</p>
-          <p className="muted">{jurisdiction.municipalCode?.note}</p>
+          <div className="pill now">Do now</div>
+          <p className="stat">{nowActions.length}</p>
+          <p className="muted">Sheet 2, buildable envelope, zoning district, FIRM, sewer/water in writing.</p>
         </div>
       </div>
       <div className="grid grid-2">
@@ -74,6 +81,116 @@ export function CommandPage() {
             </li>
           ))}
         </ul>
+      </div>
+    </>
+  );
+}
+
+export function SitePage() {
+  const { site, project } = data;
+  const p = site.parcel;
+  return (
+    <>
+      <p className="page-kicker">The lot</p>
+      <h2 className="page-title">{p.taxAddress}</h2>
+      <p className="lede">{site.oneLiner}</p>
+      <p className="muted" style={{ marginTop: 8 }}>
+        {site.disclaimer}
+      </p>
+      <div className="grid grid-3">
+        <div className="card">
+          <div className="pill">Net acres</div>
+          <p className="stat">{p.acresNet.toFixed(3)}</p>
+          <p className="muted">
+            {p.acresGross.toFixed(3)} gross · {p.acresSource}
+          </p>
+        </div>
+        <div className="card">
+          <div className="pill">Block / lot</div>
+          <p className="stat">
+            {p.block} / {p.lot}
+          </p>
+          <p className="muted">
+            {p.municipality}. Deed {p.deedBook}/{p.deedPage}. Owner of record: {p.ownerOfRecord}.
+          </p>
+        </div>
+        <div className="card">
+          <div className="pill now">Survey</div>
+          <p className="stat">Sheet 1 of 2</p>
+          <p className="muted">
+            {site.survey.firm} job {site.survey.job}. Field {site.survey.fieldDate}, signed {site.survey.planDate}.{" "}
+            {site.survey.pls} ({site.survey.license}).
+          </p>
+        </div>
+      </div>
+      <div className="card survey-frame" style={{ marginTop: 16 }}>
+        <h3>SNS sheet 1</h3>
+        <p className="muted">
+          Scale {site.survey.scale}. {site.survey.datum}. Title block address is {p.surveyTitleAddress} — {p.addressNote}
+        </p>
+        <a href={site.survey.preview} target="_blank" rel="noreferrer">
+          <img
+            className="survey-preview"
+            src={site.survey.preview}
+            alt={`Survey of ${p.taxAddress}, Block ${p.block} Lot ${p.lot}, sheet 1 of 2`}
+          />
+        </a>
+      </div>
+      <div className="grid grid-2">
+        <div className="card">
+          <h3>What sheet 1 shows</h3>
+          <ul className="list">
+            {site.whatTheSheetShows.map((line) => (
+              <li key={line} className="muted">
+                {line}
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div className="card">
+          <h3>Constraints that site the house</h3>
+          <ul className="list">
+            {site.constraints.map((c) => (
+              <li key={c.id}>
+                <span className={`pill ${c.level}`}>{c.level}</span>{" "}
+                <strong>{c.title}</strong>
+                <div className="muted">{c.detail}</div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+      <div className="grid grid-2">
+        <div className="card">
+          <h3>Do not do yet</h3>
+          <ul className="list">
+            {site.doNotDoYet.map((line) => (
+              <li key={line}>{line}</li>
+            ))}
+          </ul>
+        </div>
+        <div className="card">
+          <h3>Still missing</h3>
+          <ul className="list">
+            {site.stillMissing.map((line) => (
+              <li key={line}>{line}</li>
+            ))}
+          </ul>
+        </div>
+      </div>
+      <div className="card" style={{ marginTop: 16 }}>
+        <h3>Neighbors</h3>
+        <ul className="list">
+          {site.neighbors.map((n) => (
+            <li key={n.parcel}>
+              <strong>{n.address}</strong> · {n.parcel}
+              <div className="muted">{n.note}</div>
+            </li>
+          ))}
+        </ul>
+        <p className="muted" style={{ marginTop: 12 }}>
+          Zoning still {project.land.zoning} Utilities: sewer — {project.land.utilities.sewer}
+        </p>
       </div>
     </>
   );
@@ -321,6 +438,9 @@ export function LogPage() {
               <li key={w}>{w}</li>
             ))}
           </ul>
+          {log.followUps.length > 0 ? (
+            <p className="muted">Follow-up: {log.followUps.join(" · ")}</p>
+          ) : null}
         </div>
       ))}
     </>

@@ -1,18 +1,8 @@
 [
   {
-    "id": "a-ahj",
-    "title": "Call Hammonton Construction (ext. 108) as owner-builders",
-    "detail": "Speak with Gus Morganti / Kim Maclane. Confirm: zoning permit first; UCC folder for a new R-3/R-5 house; owner-in-fee affidavit; which subcode technical sections; 1 original + 2 sealed copies; inspection request form and 24–36 hour notice.",
-    "owner": "both",
-    "phaseId": "preconstruction",
-    "due": null,
-    "status": "open",
-    "priority": "now"
-  },
-  {
-    "id": "a-survey",
-    "title": "Order a boundary and topographic survey",
-    "detail": "You need property lines, easements, elevations, and existing features before an architect can site the house. Ask for a CAD/PDF delivery the designer can use.",
+    "id": "a-sheet2",
+    "title": "Get SNS survey sheet 2 of 2",
+    "detail": "Sheet 1 ends at a MATCHLINE. Ask Schaeffer Nassar Scheidegg (609-625-7400, job 26-244) for sheet 2 plus CAD. Also ask them to confirm the title-block address 1351 vs tax address 351 N Myrtle.",
     "owner": "you",
     "phaseId": "preconstruction",
     "due": null,
@@ -20,9 +10,29 @@
     "priority": "now"
   },
   {
-    "id": "a-soils",
-    "title": "Find out if you need soils, perc, or both",
-    "detail": "If public sewer: geotech for foundation. If septic: perc/soil evaluation plus septic design. Do not skip this; it changes foundation and location.",
+    "id": "a-envelope",
+    "title": "Plot a buildable envelope before any house sketch",
+    "detail": "Have SNS or a wetlands/civil consultant overlay: wetlands line, 300' buffer, any 150' / riparian line, FEMA A Zone, zoning setbacks, easements, and septic/well isolation. Do not hire full CDs until a pad exists on paper.",
+    "owner": "you",
+    "phaseId": "preconstruction",
+    "due": null,
+    "status": "open",
+    "priority": "now"
+  },
+  {
+    "id": "a-zoning",
+    "title": "Walk sheet 1 to Zoning (Frank Sacco, ext. 168)",
+    "detail": "Confirm district, Pinelands management area, whether a single-family house is a permitted use, bulk standards, and whether this QFARM tract needs JLUB. Bring the survey. Do not guess RR vs Forest Area.",
+    "owner": "both",
+    "phaseId": "preconstruction",
+    "due": null,
+    "status": "open",
+    "priority": "now"
+  },
+  {
+    "id": "a-flood",
+    "title": "Pull the FIRM for 351 N Myrtle / Block 5602 Lot 2.03",
+    "detail": "NJParcels already flags ~61.62 acres in Zone A. Get the panel, any BFE, and whether a candidate pad is in or out. If in: Ch. 147 floodplain development permit plus possible NJDEP 7:13. Construction Official is Floodplain Administrator.",
     "owner": "you",
     "phaseId": "preconstruction",
     "due": null,
@@ -31,8 +41,8 @@
   },
   {
     "id": "a-utils",
-    "title": "Map utilities: power, water, sewer/septic, gas, internet",
-    "detail": "Call each utility for capacity, distance to tap, and lead time. Long service runs and transformer waits can dominate the schedule.",
+    "title": "Confirm sewer and water in writing with Public Utilities",
+    "detail": "NJParcels: not in a sewer service area. Still ask distance from lot line to any municipal sewer or water main. 200-foot connection rules (Ch. 226 and 275) override a 'we wanted a well' plan if a main is that close. Ask current tap fees — 2024 code numbers may be stale.",
     "owner": "partner",
     "phaseId": "preconstruction",
     "due": null,
@@ -40,9 +50,9 @@
     "priority": "now"
   },
   {
-    "id": "a-money",
-    "title": "Decide cash vs construction loan and set a hard ceiling",
-    "detail": "Write the number you will not exceed, including 10% contingency. If a lender is involved, ask about owner-builder eligibility before design.",
+    "id": "a-ahj",
+    "title": "Call Hammonton Construction (ext. 108) as owner-builders",
+    "detail": "Speak with Gus Morganti / Kim Maclane. Confirm: zoning permit first; UCC folder for a new R-3/R-5 house; owner-in-fee affidavit; which subcode technical sections; 1 original + 2 sealed copies; inspection request form and 24–36 hour notice. Mention wetlands/flood so they point you at prior approvals.",
     "owner": "both",
     "phaseId": "preconstruction",
     "due": null,
@@ -50,9 +60,9 @@
     "priority": "now"
   },
   {
-    "id": "a-insure",
-    "title": "Talk to a construction insurance broker",
-    "detail": "Ask for builder's risk, general liability, and whether workers' comp is required for owner-builders in your state. Collect COIs from every trade before they mobilize.",
+    "id": "a-loi",
+    "title": "Ask SNS whether an NJDEP LOI exists and is still valid",
+    "detail": "The wetlands line on sheet 1 is a field delineation. A Letter of Interpretation is what NJDEP will honor. If there is no current LOI, budget time and money for one before you lock a house location.",
     "owner": "you",
     "phaseId": "preconstruction",
     "due": null,
@@ -60,11 +70,41 @@
     "priority": "soon"
   },
   {
-    "id": "a-design",
-    "title": "Interview 2–3 designers or architects",
-    "detail": "Bring the lot, budget ceiling, must-haves, and whether you will GC. Ask who stamps drawings, who handles energy calcs, and how they coordinate structural and civil.",
-    "owner": "partner",
-    "phaseId": "design",
+    "id": "a-soils",
+    "title": "Plan perc / soils on the upland, not the swamp",
+    "detail": "If septic: Atlantic County Health + Pinelands nitrate dilution (2 ppm model) + 5-foot seasonal high water. Do the work on land that is outside wetlands and the 300-foot buffer. If somehow on public sewer: still get geotech for foundation once a pad is chosen.",
+    "owner": "you",
+    "phaseId": "preconstruction",
+    "due": null,
+    "status": "open",
+    "priority": "soon"
+  },
+  {
+    "id": "a-qfarm",
+    "title": "Ask the assessor about QFARM rollback before a zoning filing",
+    "detail": "Tax records carry a qualified-farm row. Building a house can change farmland assessment. Get the rollback picture from the assessor or a NJ farm-assessment advisor. Not tax advice.",
+    "owner": "you",
+    "phaseId": "preconstruction",
+    "due": null,
+    "status": "open",
+    "priority": "soon"
+  },
+  {
+    "id": "a-money",
+    "title": "Decide cash vs construction loan and set a hard ceiling",
+    "detail": "Write the number you will not exceed, including 10% contingency. Wetlands, flood, and septic on a 95-acre tract can move that number. If a lender is involved, ask about owner-builder eligibility before design.",
+    "owner": "both",
+    "phaseId": "preconstruction",
+    "due": null,
+    "status": "open",
+    "priority": "soon"
+  },
+  {
+    "id": "a-insure",
+    "title": "Talk to a construction insurance broker",
+    "detail": "Ask for builder's risk, general liability, and whether workers' comp is required for owner-builders in New Jersey. Collect COIs from every trade before they mobilize.",
+    "owner": "you",
+    "phaseId": "preconstruction",
     "due": null,
     "status": "open",
     "priority": "soon"
@@ -72,11 +112,21 @@
   {
     "id": "a-program",
     "title": "Write a one-page house program",
-    "detail": "Beds, baths, office, garage, accessibility, outdoor living, energy goals, and a not-to-exceed heated square footage. This document keeps design from floating.",
+    "detail": "Beds, baths, office, garage, accessibility, outdoor living, energy goals, and a not-to-exceed heated square footage. Keep it modest until the envelope is known — the lot may only offer a small upland pad.",
     "owner": "both",
     "phaseId": "design",
     "due": null,
     "status": "open",
-    "priority": "soon"
+    "priority": "later"
+  },
+  {
+    "id": "a-design",
+    "title": "Interview designers only after a pad exists on paper",
+    "detail": "Bring the SNS survey (both sheets), envelope exhibit, budget ceiling, and owner-builder delivery. Ask who stamps drawings and who coordinates wetlands/civil. Full CDs come after siting, not before.",
+    "owner": "partner",
+    "phaseId": "design",
+    "due": null,
+    "status": "open",
+    "priority": "later"
   }
 ]

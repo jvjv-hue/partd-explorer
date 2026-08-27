@@ -3,6 +3,7 @@ import { data } from "../data";
 
 const links = [
   ["/", "Command"],
+  ["/site", "The lot"],
   ["/hammonton", "Hammonton"],
   ["/schedule", "Schedule"],
   ["/budget", "Budget"],
@@ -20,7 +21,11 @@ export function Layout() {
         <div className="brand">
           <div className="brand-kicker">{project.productName}</div>
           <h1>{project.name}</h1>
-          <p>{project.land.jurisdiction}</p>
+          <p>
+            {project.land.address}
+            <br />
+            {project.land.parcel}
+          </p>
         </div>
         <nav>
           {links.map(([to, label]) => (

@@ -92,6 +92,18 @@ h2.page-title {
 .muted { color: var(--ink-soft); font-size: 14px; line-height: 1.5; }
 .stat { font-family: var(--serif); font-size: 28px; margin: 0; }
 
+.survey-preview {
+  display: block;
+  width: 100%;
+  max-height: 640px;
+  object-fit: contain;
+  background: #f7f3ea;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  margin-top: 12px;
+}
+.survey-frame a { color: inherit; }
+
 .pill {
   display: inline-block;
   font-size: 11px;
