@@ -18,8 +18,8 @@
         },
         {
           "id": "t-survey",
-          "title": "Boundary + topo survey (sheet 1 on file; sheet 2 outstanding)",
-          "status": "in-progress",
+          "title": "Boundary + topo survey (SNS S-01 sheets 1 and 2 on file)",
+          "status": "complete",
           "critical": true
         },
         {

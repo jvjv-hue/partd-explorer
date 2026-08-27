@@ -29,7 +29,7 @@ export function CommandPage() {
             {site.parcel.acresNet.toFixed(1)} ac
           </p>
           <p className="muted">
-            Block {site.parcel.block} Lot {site.parcel.lot}. SNS sheet 1 on file; sheet 2 missing.{" "}
+            Block {site.parcel.block} Lot {site.parcel.lot}. SNS sheets 1 and 2 on file.{" "}
             <Link to="/site">Open the survey digest</Link>.
           </p>
         </div>
@@ -41,14 +41,16 @@ export function CommandPage() {
         <div className="card">
           <div className="pill now">Do now</div>
           <p className="stat">{nowActions.length}</p>
-          <p className="muted">Sheet 2, buildable envelope, zoning district, FIRM, sewer/water in writing.</p>
+          <p className="muted">Buildable envelope, zoning district, FIRM, sewer/water in writing. Sheet 2 is in.</p>
         </div>
       </div>
       <div className="grid grid-2">
         <div className="card">
           <h3>Do next</h3>
           <ul className="list">
-            {actions.map((a) => (
+            {actions
+              .filter((a) => a.status !== "complete")
+              .map((a) => (
               <li key={a.id}>
                 <span className={`pill ${a.priority}`}>{a.priority}</span>{" "}
                 <strong>{a.title}</strong>
@@ -115,30 +117,35 @@ export function SitePage() {
           </p>
         </div>
         <div className="card">
-          <div className="pill now">Survey</div>
-          <p className="stat">Sheet 1 of 2</p>
+          <div className="pill moss">Survey</div>
+          <p className="stat">Both sheets</p>
           <p className="muted">
-            {site.survey.firm} job {site.survey.job}. Field {site.survey.fieldDate}, signed {site.survey.planDate}.{" "}
+            {site.survey.firm} job {site.survey.job}. Field {site.survey.fieldDate}. Title block {site.survey.planDate}.{" "}
             {site.survey.pls} ({site.survey.license}).
           </p>
         </div>
       </div>
-      <div className="card survey-frame" style={{ marginTop: 16 }}>
-        <h3>SNS sheet 1</h3>
-        <p className="muted">
-          Scale {site.survey.scale}. {site.survey.datum}. Title block address is {p.surveyTitleAddress} — {p.addressNote}
-        </p>
-        <a href={site.survey.preview} target="_blank" rel="noreferrer">
-          <img
-            className="survey-preview"
-            src={site.survey.preview}
-            alt={`Survey of ${p.taxAddress}, Block ${p.block} Lot ${p.lot}, sheet 1 of 2`}
-          />
-        </a>
-      </div>
+      {site.survey.sheets.map((sh) => (
+        <div className="card survey-frame" style={{ marginTop: 16 }} key={sh.n}>
+          <h3>{sh.label}</h3>
+          <p className="muted">
+            Scale {site.survey.scale}. {site.survey.datum}. {sh.shows}
+          </p>
+          <a href={sh.preview} target="_blank" rel="noreferrer">
+            <img
+              className="survey-preview"
+              src={sh.preview}
+              alt={`Survey of ${p.taxAddress}, Block ${p.block} Lot ${p.lot}, ${sh.label}`}
+            />
+          </a>
+        </div>
+      ))}
+      <p className="muted" style={{ marginTop: 8 }}>
+        Title block address is {p.surveyTitleAddress} — {p.addressNote}
+      </p>
       <div className="grid grid-2">
         <div className="card">
-          <h3>What sheet 1 shows</h3>
+          <h3>What the two sheets show</h3>
           <ul className="list">
             {site.whatTheSheetShows.map((line) => (
               <li key={line} className="muted">

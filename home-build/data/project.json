@@ -28,13 +28,13 @@
     "jurisdiction": "Town of Hammonton, Atlantic County, New Jersey (Pinelands Town)",
     "zoning": "TBD — confirm district on the official Hammonton zoning map (Frank Sacco). Do not guess from the tax map.",
     "utilities": {
-      "power": "Overhead along Myrtle Street (poles on SNS sheet 1). Provider not confirmed.",
+      "power": "Overhead along Myrtle Street and the Pine Road corner (poles on SNS sheet 1). Provider not confirmed.",
       "water": "Unknown. If a municipal main is within 200 feet of the lot line and there is no well, Hammonton requires connection.",
       "sewer": "NJParcels: not in a sewer service area. Likely Pinelands septic unless Public Utilities shows a main within 200 feet of a lot line.",
       "gas": "Unknown. NJParcels lists no gas provider.",
       "internet": "unknown"
     },
-    "notes": "SNS survey sheet 1 (job 26-244, 7 Aug 2026): vacant wooded lot, 96.050± ac gross / 94.968± ac net. Title block says 1351 N. Myrtle Street; tax records say 351 — confirm with the surveyor. Wetlands flags WL-A1–A26, labeled 300' wetlands buffer, Great Swamp Branch, MATCHLINE to missing sheet 2. FEMA overlay: ~61.62 ac in Zone A. Zoning permit still required before UCC. Do not site or clear until a buildable envelope is plotted. Full digest in site.json."
+    "notes": "SNS S-01 sheets 1 and 2 (job 26-244): vacant wooded lot, 96.050± ac gross / 94.968± ac net. Title blocks say 1351 N. Myrtle Street; tax records say 351 — confirm with the surveyor. Pine Road (50') meets Myrtle Street (50') at the P.O.B. Wetlands flags WL-A1–A26 and a 300' wetlands buffer on sheet 1; Great Swamp Branch on both sheets. FEMA overlay: ~61.62 ac in Zone A. Zoning permit still required before UCC. Do not site or clear until a buildable envelope is plotted. Full digest in site.json."
   },
   "financing": {
     "type": "TBD",
@@ -85,7 +85,7 @@
     }
   ],
   "cursorHowTo": [
-    "SNS just emailed survey sheet 2 — file it and update the envelope notes.",
+    "SNS emailed CAD of both survey sheets — file it under home-build/survey/.",
     "Frank Sacco says the zoning district is ___ ; write that on the lot.",
     "Public Utilities confirmed no sewer in Myrtle; we are on Pinelands septic.",
     "What do we still need before we can pull a zoning permit?",

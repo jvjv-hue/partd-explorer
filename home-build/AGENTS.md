@@ -5,7 +5,7 @@ This repository also contains a Medicare Part D PHP app at the root. When the us
 ## Source of truth
 
 - `home-build/data/*.json` — project books (`site.json` is the lot / survey digest)
-- `home-build/survey/` — SNS job 26-244 sheet 1 (sheet 2 not on file)
+- `home-build/survey/` — SNS job 26-244 S-01 sheets 1 and 2
 - `home-build/code/hammonton-code-through-021-2024.txt` — general town code through Ord. 021-2024
 - Chapter 175 Land Development (zoning/Pinelands) is NOT in that file; use `data/jurisdiction.json` until the user adds that volume
 

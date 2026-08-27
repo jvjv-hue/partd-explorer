@@ -102,6 +102,15 @@ export interface SiteFile {
     preview: string;
     certifiedTo: string;
     notesOnSheet: string[];
+    drawing?: string;
+    filenameDate?: string;
+    sheets: {
+      n: number;
+      label: string;
+      file: string;
+      preview: string;
+      shows: string;
+    }[];
   };
   whatTheSheetShows: string[];
   constraints: {

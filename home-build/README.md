@@ -22,7 +22,7 @@ The town code export is in `code/hammonton-code-through-021-2024.txt` (general o
 
 ## First facts for Hammonton
 
-The lot is **351 N Myrtle St, Block 5602 Lot 2.03** (~95 net acres, vacant wooded). SNS survey sheet 1 is in `survey/`. Sheet 2 is missing. Wetlands + 300-foot buffer + floodplain control siting. Zoning permit before any construction permit.
+The lot is **351 N Myrtle St, Block 5602 Lot 2.03** (~95 net acres, vacant wooded). SNS S-01 sheets 1 and 2 are in `survey/`. Pine Road meets Myrtle at the P.O.B. Wetlands + 300-foot buffer + floodplain control siting. Zoning permit before any construction permit.
 
 1. Zoning permit before any construction permit.
 2. If sewer or water is within 200 feet of the lot line, you generally must connect. Tax overlay currently says this parcel is **not** in a sewer service area — confirm in writing.

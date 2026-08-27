@@ -48,5 +48,34 @@
       "Pull FIRM"
     ],
     "author": "both"
+  },
+  {
+    "id": "log-003",
+    "date": "2026-08-27",
+    "weather": "n/a — desk day",
+    "crew": "owners only",
+    "summary": "Filed SNS S-01 sheet 2 and a fuller sheet 1 (filenames 13 Aug 2026). Pine Road is labeled. The MATCHLINE is closed. Envelope overlay is now the hold point, not a missing sheet.",
+    "workDone": [
+      "Confirmed Pine Road 50' ROW intersecting Myrtle Street 50' ROW at mag-nail P.O.B.",
+      "Read sheet 2: Lot 1 line with pins set, Great Swamp Branch closing line ~2,000', topo 54–68, same 96.050 / 94.968 acreage",
+      "Noted title blocks still say 1351 N. Myrtle Street",
+      "Marked survey task complete; CAD and envelope remain open"
+    ],
+    "delays": [
+      "Cannot site a house until a buildable-envelope overlay exists"
+    ],
+    "deliveries": [
+      "26-244-S-01 Survey Sheet 1_08-13-26.pdf",
+      "26-244-S-01 Survey Sheet 2_08-13-26.pdf"
+    ],
+    "visitors": [],
+    "photos": [],
+    "followUps": [
+      "Ask SNS for CAD and 351 vs 1351",
+      "Walk both sheets to Frank Sacco",
+      "Confirm sewer/water on Myrtle and Pine",
+      "Pull FIRM"
+    ],
+    "author": "both"
   }
 ]

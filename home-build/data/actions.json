@@ -1,18 +1,28 @@
 [
-  {
-    "id": "a-sheet2",
-    "title": "Get SNS survey sheet 2 of 2",
-    "detail": "Sheet 1 ends at a MATCHLINE. Ask Schaeffer Nassar Scheidegg (609-625-7400, job 26-244) for sheet 2 plus CAD. Also ask them to confirm the title-block address 1351 vs tax address 351 N Myrtle.",
-    "owner": "you",
-    "phaseId": "preconstruction",
-    "due": null,
-    "status": "open",
-    "priority": "now"
-  },
+    {
+      "id": "a-sheet2",
+      "title": "Get SNS survey sheet 2 of 2",
+      "detail": "Received 27 Aug 2026: S-01 sheets 1 and 2 (filenames 13 Aug 2026). CAD still useful. Title blocks still say 1351 vs tax 351 — confirm with SNS when you ask for CAD.",
+      "owner": "you",
+      "phaseId": "preconstruction",
+      "due": null,
+      "status": "complete",
+      "priority": "now"
+    },
+    {
+      "id": "a-cad",
+      "title": "Ask SNS for CAD of both sheets",
+      "detail": "Job 26-244, S-01. Architect and civil need DWG/CAD, not just the PDF, to plot the envelope. While on the phone: confirm 1351 vs 351 and whether an LOI exists.",
+      "owner": "you",
+      "phaseId": "preconstruction",
+      "due": null,
+      "status": "open",
+      "priority": "now"
+    },
   {
     "id": "a-envelope",
     "title": "Plot a buildable envelope before any house sketch",
-    "detail": "Have SNS or a wetlands/civil consultant overlay: wetlands line, 300' buffer, any 150' / riparian line, FEMA A Zone, zoning setbacks, easements, and septic/well isolation. Do not hire full CDs until a pad exists on paper.",
+    "detail": "Both SNS sheets are on file. Have SNS or a wetlands/civil consultant overlay: wetlands line, 300' buffer, any 150' / riparian line, FEMA A Zone, zoning setbacks, easements, and septic/well isolation. Do not hire full CDs until a pad exists on paper.",
     "owner": "you",
     "phaseId": "preconstruction",
     "due": null,
@@ -22,7 +32,7 @@
   {
     "id": "a-zoning",
     "title": "Walk sheet 1 to Zoning (Frank Sacco, ext. 168)",
-    "detail": "Confirm district, Pinelands management area, whether a single-family house is a permitted use, bulk standards, and whether this QFARM tract needs JLUB. Bring the survey. Do not guess RR vs Forest Area.",
+    "detail": "Confirm district, Pinelands management area, whether a single-family house is a permitted use, bulk standards, and whether this QFARM tract needs JLUB. Bring both sheets. Do not guess RR vs Forest Area.",
     "owner": "both",
     "phaseId": "preconstruction",
     "due": null,

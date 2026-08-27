@@ -1,13 +1,13 @@
 {
   "helps": true,
-  "oneLiner": "This is a ~95-acre vacant wooded Pinelands tract at Myrtle Street, not a suburban lot. The house can only go on whatever upland remains after wetlands, the 300-foot wetlands buffer, floodplain, setbacks, and easements.",
-  "status": "sheet-1-on-file",
-  "disclaimer": "Read from SNS sheet 1 plus public tax/flood overlays. Not a legal description, not an LOI, not a zoning determination. The raised-seal original and the Construction Official / NJDEP / Pinelands Commission win.",
+  "oneLiner": "Both SNS sheets are on file. ~95 net acres, vacant and wooded, with Pine Road and Myrtle Street frontage. Wetlands flags and the 300-foot buffer sit on the street sheet; Great Swamp Branch runs the east side. The house still only fits on remaining upland after buffers, flood, setbacks, and septic isolation.",
+  "status": "both-sheets-on-file",
+  "disclaimer": "Read from SNS S-01 sheets 1 and 2 (filenames dated 13 Aug 2026; title blocks dated 7 Aug 2026) plus public tax/flood overlays. Not a legal description, not an LOI, not a zoning determination. These sheets say they are for municipal/agency review and are not construction documents until issued as such. The raised-seal original and the Construction Official / NJDEP / Pinelands Commission win.",
   "parcel": {
     "ownerOfRecord": "James Vincenzo Penza",
     "taxAddress": "351 N Myrtle St, Hammonton, NJ 08037",
     "surveyTitleAddress": "1351 N. Myrtle Street",
-    "addressNote": "The SNS title block prints 1351 N. Myrtle Street. Atlantic County tax records for Block 5602 Lot 2.03 use 351 N Myrtle St, which matches the 251 / 301 / 399 Myrtle sequence. Confirm with SNS whether 1351 is a title-block typo.",
+    "addressNote": "Both SNS title blocks still print 1351 N. Myrtle Street. Atlantic County tax records for Block 5602 Lot 2.03 use 351 N Myrtle St (251 / 301 / 399 sequence). Confirm with SNS — it is on the drawing, not just the first PDF.",
     "municipality": "Town of Hammonton",
     "county": "Atlantic County",
     "state": "NJ",
@@ -20,8 +20,8 @@
     "taxClass": "Vacant land and qualified farm (QFARM) rows on NJParcels",
     "acresGross": 96.05,
     "acresNet": 94.968,
-    "acresSource": "SNS survey sheet 1 label: 96.050± acres gross, 94.968± acres net. Vacant, wooded lot.",
-    "zoningDistrict": "TBD — take sheet 1 to Frank Sacco / the official zoning map. Do not guess RR vs Forest Area from the tax map.",
+    "acresSource": "Both SNS sheets: 96.050± acres gross, 94.968± acres net. Vacant, wooded lot.",
+    "zoningDistrict": "TBD — take both sheets to Frank Sacco / the official zoning map. Do not guess RR vs Forest Area from the tax map.",
     "pinelandsManagementArea": "TBD"
   },
   "survey": {
@@ -32,62 +32,82 @@
     "license": "NJ 33541",
     "coa": "24GA28103800",
     "job": "26-244",
+    "drawing": "S-01",
     "drawnBy": "MJE",
     "checkedBy": "HAT",
     "fieldDate": "2026-08-03",
     "planDate": "2026-08-07",
-    "sheet": "1 of 2",
+    "filenameDate": "2026-08-13",
+    "sheet": "1 of 2 and 2 of 2",
     "scale": "1\" = 75'",
     "datum": "NAD 83 New Jersey State Plane Coordinate System",
-    "file": "home-build/survey/26-244-sheet-1-existing-dwellings.pdf",
+    "file": "home-build/survey/26-244-S-01-sheet-1-08-13-26.pdf",
     "preview": "/survey-sheet-1.jpg",
     "certifiedTo": "James Vincenzo Penza (plus title insurer / mortgage holder as stated on the certification)",
     "notesOnSheet": [
       "Locations of existing structures are approximate.",
       "Certification excludes improvements or easements below the surface and not visible.",
       "Plan is null and void without the raised impression seal of the signing surveyor.",
-      "MATCHLINE — the rest of the tract is on sheet 2, which is not on file."
+      "Sheet 2 states the set is for municipal and agency review and shall not be used as construction documents until all conditions of approval are satisfied and the drawings are marked issued for construction.",
+      "MATCHLINE joins sheet 1 (street frontage) to sheet 2 (interior toward Lot 1 and Great Swamp Branch)."
+    ],
+    "sheets": [
+      {
+        "n": 1,
+        "label": "Sheet 1 of 2 — Myrtle / Pine frontage",
+        "file": "home-build/survey/26-244-S-01-sheet-1-08-13-26.pdf",
+        "preview": "/survey-sheet-1.jpg",
+        "shows": "P.O.B. at Pine Road × Myrtle Street, wetlands flags WL-A1–A26, 300-foot wetlands buffer, neighboring dwellings (approximate), topo ~58–69 ft."
+      },
+      {
+        "n": 2,
+        "label": "Sheet 2 of 2 — interior / Great Swamp Branch",
+        "file": "home-build/survey/26-244-S-01-sheet-2-08-13-26.pdf",
+        "preview": "/survey-sheet-2.jpg",
+        "shows": "MATCHLINE continuation, Lot 1 line, stream closing line ~2,000 ft, pins set, topo ~54–68 ft, no street frontage."
+      }
     ]
   },
   "whatTheSheetShows": [
-    "Vacant wooded lot. The existing dwellings drawn near the Myrtle frontage sit on adjoining lots (including Lot 2.02) and are labeled approximate.",
-    "Myrtle Street is a 50-foot right-of-way. Sheet 1 shows long Myrtle frontage (segments including 681.81' and 663.94') plus utility poles, edge of pavement, edge of gravel, a bridge, and guardrail.",
-    "Point of beginning at the street intersection: mag nail set (P.O.B.), 30\" cap set. A second 50-foot-wide road meets Myrtle at that corner (Pine Road on the tax map — confirm the label on sheet 2).",
-    "Great Swamp Branch and a labeled stream bank along the Lot 3 side, with a sequence of ± distances along the bank.",
-    "Freshwater-wetlands flags WL-A1 through at least WL-A26, elevations roughly 60–67 feet (examples: WL-A1 63.07, WL-A2 63.85, WL-A4 63.13, WL-A23 61.01, WL-A26 66.83).",
-    "A dashed-and-dotted line labeled 300' WETLANDS BUFFER running inside the lot, roughly parallel to the wetlands line. A 150-foot annotation also appears near the stream / centerline notes; treat it as a second buffer to confirm on the original (riparian vs wetlands transition — do not assume).",
-    "Wire fence along parts of the line; pins set and found (one pin found disturbed); concrete monument found near the matchline; bearings such as S30°03'07\"W, N20°50'24\"W, S68°48'37\"W."
+    "Vacant wooded lot, 96.050± ac gross / 94.968± ac net, labeled on both sheets.",
+    "PINE ROAD is labeled 50.00' wide and meets MYRTLE STREET (also 50.00' wide) at a mag-nail P.O.B. Pine frontage segments include 1,208.66' and 1,217.71'. Myrtle has long frontage (segments including 681.81' and 663.94'), utility poles, edge of pavement / gravel, a bridge, and guardrail. End of pavement is noted near the intersection.",
+    "Existing dwellings drawn near the Myrtle frontage sit on adjoining lots (Lot 2.02 and others) and are labeled approximate.",
+    "Great Swamp Branch, stream bank, and stream centerline run the east side. Sheet 2 carries a CLOSING LINE along that water of N66°05'34\"E, 2,000'±, with Lot 8 across the branch.",
+    "Freshwater-wetlands flags WL-A1 through at least WL-A26 are on sheet 1 (Myrtle/Pine side), elevations roughly 60–64 ft. Sheet 2 (deep interior) shows topo and the stream but not that flag string in the extract.",
+    "A dashed-and-dotted line labeled 300' WETLANDS BUFFER on sheet 1. A 150-foot annotation also appears near stream/centerline notes — confirm on the original whether that is riparian (N.J.A.C. 7:13) or a second wetlands transition.",
+    "Topography: Myrtle/Pine corner and the Lot 2.02 fence sit higher (~65–69). Land falls toward Great Swamp Branch (~54–56 on sheet 2). Higher ground at the intersection is also where the wetlands flags are — high does not mean buildable.",
+    "Sheet 2 interior toward Lot 1: PIN SET corners, 1,237.89' line (S64°09'24\"W), 181.33' (S21°29'52\"E), 598.79', and an 852'± leg (S05°05'48\"E). Contours rise from the 54–55 flats toward the 60s near Lot 1. That is geometry, not a house pad, until wetlands/flood/setbacks are overlaid."
   ],
   "constraints": [
     {
       "id": "wetlands",
       "level": "high",
       "title": "Delineated wetlands on the lot",
-      "detail": "Flags WL-A1–WL-A26 are a field wetlands line, not a sketch. Clearing, fill, or a house in wetlands or the NJDEP transition area needs NJDEP (and usually Pinelands) approval. Hammonton Ch. 175-140 generally prohibits development in wetlands and transition areas and asks for a no-significant-adverse-impact showing within 300 feet of wetlands."
+      "detail": "Flags WL-A1–WL-A26 on sheet 1 are a field wetlands line. Clearing, fill, or a house in wetlands or the NJDEP transition area needs NJDEP (and usually Pinelands) approval. Hammonton Ch. 175-140 generally prohibits development in wetlands and transition areas and asks for a no-significant-adverse-impact showing within 300 feet of wetlands."
     },
     {
       "id": "buffer-300",
       "level": "high",
-      "title": "300-foot wetlands buffer on the drawing",
-      "detail": "SNS already plotted a 300' wetlands buffer. That is the Hammonton / Pinelands planning setback, which can be stricter than a 50-foot or 150-foot NJDEP transition area. The house, septic, driveway, and well have to be designed against this line (and the missing sheet-2 continuation), not against the tax map."
+      "title": "300-foot wetlands buffer on sheet 1",
+      "detail": "SNS plotted a 300' wetlands buffer on the Myrtle/Pine sheet. That Hammonton / Pinelands planning setback can be stricter than a 50-foot or 150-foot NJDEP transition area. House, septic, driveway, and well have to be designed against both sheets, not the tax map."
     },
     {
       "id": "flood",
       "level": "high",
       "title": "Most of the tract is FEMA A Zone",
-      "detail": "NJParcels QFARM overlay (FEMA National Flood Hazard Layer): about 61.62 acres, stated as 71.38% of the property, are in Zone A (floodplain). That overlay acreage does not exactly match the 96-acre survey total — use it as a warning, then pull the FIRM / NJ flood maps for the pad. Work in a flood hazard area needs a Hammonton floodplain development permit (Ch. 147) and may need NJDEP Flood Hazard Area review (N.J.A.C. 7:13). 180-day start clock if a flood permit issues."
+      "detail": "NJParcels QFARM overlay (FEMA National Flood Hazard Layer): about 61.62 acres, stated as 71.38% of the property, are in Zone A. Pull the FIRM for a candidate pad. Work in a flood hazard area needs a Hammonton floodplain development permit (Ch. 147) and may need NJDEP 7:13. 180-day start clock if a flood permit issues."
     },
     {
       "id": "swamp-branch",
       "level": "high",
-      "title": "Great Swamp Branch",
-      "detail": "A named stream on the east side of sheet 1. Riparian zone (often 150 feet under N.J.A.C. 7:13, resource-value dependent) and any floodway sit on top of the wetlands buffer. Do not pick a house location that 'looks dry' from the road without a civil overlay."
+      "title": "Great Swamp Branch on both sheets",
+      "detail": "Named stream on the east side, with a 2,000-foot± closing line on sheet 2. Riparian zone (often 150 feet under N.J.A.C. 7:13, resource-value dependent) and any floodway sit on top of the wetlands buffer. Do not pick a house location that looks dry from the road without a civil overlay."
     },
     {
       "id": "sewer",
       "level": "high",
       "title": "Not in a sewer service area (tax overlay)",
-      "detail": "NJParcels says this property is not in a sewer service area. Expect Pinelands nitrate-dilution septic plus Atlantic County Health — unless Public Utilities shows a municipal main within 200 feet of a lot line, in which case Hammonton § 226-28 can still force a connection. Confirm in writing before schematic design."
+      "detail": "NJParcels says this property is not in a sewer service area. Expect Pinelands nitrate-dilution septic plus Atlantic County Health — unless Public Utilities shows a municipal main within 200 feet of a lot line. Confirm in writing. Ask about both Myrtle and Pine."
     },
     {
       "id": "wooded",
@@ -104,8 +124,8 @@
     {
       "id": "frontage",
       "level": "medium",
-      "title": "Two public-road frontages",
-      "detail": "Myrtle Street plus the intersecting 50-foot road. Ch. 247 generally wants curbs and sidewalks on public-road frontage before CO unless Planning/Zoning Board waives. Rural / RR / REC is Area #3 — still ask; do not assume a waiver."
+      "title": "Two public-road frontages: Myrtle Street and Pine Road",
+      "detail": "Both are 50-foot rights-of-way. Ch. 247 generally wants curbs and sidewalks on public-road frontage before CO unless Planning/Zoning Board waives. Rural / RR / REC is Area #3 — still ask; do not assume a waiver. Driveway location cannot cut the wetlands line."
     }
   ],
   "neighbors": [
@@ -122,19 +142,29 @@
     {
       "parcel": "Block 5602 Lot 3",
       "address": "399 N Myrtle St",
-      "note": "Across / along Great Swamp Branch on sheet 1. Farm in tax records."
+      "note": "Along Great Swamp Branch on sheet 1. Farm in tax records."
     },
     {
       "parcel": "Block 5602 Lot 1",
       "address": "401-499 Rt 206",
-      "note": "Listed as adjacent on NJParcels."
+      "note": "Sheet 2 shares a long PIN SET line with Lot 1 (1,237.89' and related legs)."
+    },
+    {
+      "parcel": "Lot 8 (sheet 2)",
+      "address": "Across Great Swamp Branch",
+      "note": "Labeled LOT 8 on sheet 2, north/east of the stream closing line. Confirm tax block/lot before any 200-foot notice list."
     }
   ],
   "sources": [
     {
-      "title": "SNS survey sheet 1 (job 26-244)",
+      "title": "SNS survey sheet 1 (job 26-244, S-01)",
       "url": null,
-      "file": "home-build/survey/26-244-sheet-1-existing-dwellings.pdf"
+      "file": "home-build/survey/26-244-S-01-sheet-1-08-13-26.pdf"
+    },
+    {
+      "title": "SNS survey sheet 2 (job 26-244, S-01)",
+      "url": null,
+      "file": "home-build/survey/26-244-S-01-sheet-2-08-13-26.pdf"
     },
     {
       "title": "NJParcels — 351 N Myrtle St (vacant land)",
@@ -146,18 +176,18 @@
     }
   ],
   "stillMissing": [
-    "Survey sheet 2 of 2 (MATCHLINE).",
     "Official Hammonton zoning district and Pinelands management area.",
     "Whether SNS or another consultant already has an NJDEP Letter of Interpretation, and whether it is still valid.",
     "FIRM panel / flood elevation for a candidate house pad.",
     "Written confirmation from Public Utilities: sewer and water in Myrtle or Pine, distance to the lot line, tap fees.",
-    "CAD/PDF of both sheets the architect and civil can actually draft on.",
+    "CAD of both sheets the architect and civil can actually draft on.",
     "Buildable-envelope exhibit: wetlands + 300' buffer + riparian + flood + zoning setbacks + easements + septic/well isolation.",
-    "Chapter 175 Land Development volume (still a separate AmLegal book)."
+    "Chapter 175 Land Development volume (still a separate AmLegal book).",
+    "Confirm 1351 vs 351 with SNS."
   ],
   "doNotDoYet": [
-    "Do not hire full construction documents until a civil/wetlands person plots a pad that clears the 300-foot buffer and floodplain — or you have written relief.",
+    "Do not hire full construction documents until a civil/wetlands person plots a pad that clears the 300-foot buffer and floodplain — or you have written relief. Both sheets are now available for that overlay.",
     "Do not clear trees or cut a construction entrance.",
-    "Do not assume the Myrtle Street frontage is the house site because that is where the road and neighboring houses are. Sheet 1 puts wetlands flags and the 300-foot buffer in that area."
+    "Do not assume the Myrtle / Pine intersection is the house site because that is the P.O.B. and the neighboring houses. Sheet 1 puts wetlands flags and the 300-foot buffer in that corner. Sheet 2 interior is also not a pad until flood and buffers are plotted."
   ]
 }

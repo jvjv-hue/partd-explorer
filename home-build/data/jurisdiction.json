@@ -90,7 +90,7 @@
     "applicationBoxes": "On the UCC Construction Permit folder: owner in fee; check that a new private residence will be constructed for your own occupancy; check which work you will personally perform (building / fire / electrical / plumbing). Licensed trades seal their own technical sections."
   },
   "sequence": [
-    "SNS sheet 1 is on file for Block 5602 Lot 2.03 (351 N Myrtle / survey title 1351). Get sheet 2, confirm zoning district and Pinelands area with Frank Sacco, and plot the buildable envelope (wetlands + 300' buffer + flood + setbacks) before schematic design.",
+    "SNS S-01 sheets 1 and 2 are on file for Block 5602 Lot 2.03 (351 N Myrtle / survey title 1351). Confirm zoning district and Pinelands area with Frank Sacco, and plot the buildable envelope (wetlands + 300' buffer + flood + setbacks) before schematic design.",
     "If the house does not meet bulk standards, stop and talk to Zoning (Frank Sacco) and possibly the Joint Land Use Board. Variances in several residential districts can trigger Pinelands Development Credits.",
     "Zoning permit first. Hammonton will not take a construction permit packet until the zoning permit is obtained and paid.",
     "Prior approvals as needed: Atlantic County Health (septic), well permit, Pinelands notice/review, soil conservation, driveway/entrance, tree removal, NJ American Water or municipal water/sewer taps.",
@@ -228,7 +228,7 @@
   },
   "openQuestionsForTheLot": [
     "Official zoning district and Pinelands management area (still TBD)",
-    "Survey sheet 2 of 2",
+    "CAD of the SNS survey (PDFs of both sheets are on file)",
     "Whether a current NJDEP LOI exists",
     "FIRM panel and whether a house pad can sit outside Zone A",
     "Sewer/water in Myrtle or Pine — written confirmation (tax overlay says not in a sewer service area)",
