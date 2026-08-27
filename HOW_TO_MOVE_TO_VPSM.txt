@@ -1,0 +1,8 @@
+Download OWNER_DESK_DOWNLOAD.zip from this branch, unzip it, then upload the unzipped files to https://github.com/jvjv-hue/vpsm
+
+On GitHub vpsm (logged in as jvjv-hue):
+1. Add file → Upload files
+2. Drag in README.md, AGENTS.md, package.json, data, survey, src, code, public, .cursor
+3. Commit to main
+
+Keep vpsm private. After it is up, tell the agent "it's on vpsm" so home-build can be removed from this public repo.
